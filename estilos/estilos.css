@@ -1,0 +1,44 @@
+      body {
+        background-color: #f8f9fa;
+      }
+      .players-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        grid-auto-rows: 260px;
+        gap: 1.5rem;
+      }
+      .player-card {
+        border-radius: 1rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        padding: 1.5rem;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      .player-card.big {
+        grid-row: span 2; /* Esta hace que ocupe el doble de alto */
+      }
+      .player-img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        position: absolute;
+        top: 10px;
+        left: 20px;
+        border: 3px solid #fff;
+      }
+      .player-name {
+        margin-left: 110px;
+        font-weight: bold;
+        font-size: 1.3rem;
+      }
+      .player-title {
+        margin-left: 110px;
+        font-size: 1rem;
+        opacity: 0.9;
+      }
+      .card-text {
+        margin-top: 1rem;
+        font-size: 1rem;
+      }
